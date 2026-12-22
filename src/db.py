@@ -1,5 +1,7 @@
 import json
 import sqlite3
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -7,16 +9,25 @@ DB_PATH = BASE_DIR / "data" / "quiz_analytics.db"
 QUESTIONS_PATH = BASE_DIR / "data" / "questions.json"
 
 
-def get_connection() -> sqlite3.Connection:
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys = ON;")
-    return conn
+@contextmanager
+def get_connection(db_path: Path | None = None) -> Iterator[sqlite3.Connection]:
+    path = db_path or DB_PATH
+    path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(path)
+    try:
+        conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA foreign_keys = ON;")
+        yield conn
+        conn.commit()
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
 
 
-def init_db() -> None:
-    with get_connection() as conn:
+def init_db(db_path: Path | None = None) -> None:
+    with get_connection(db_path) as conn:
         conn.executescript(
             """
             CREATE TABLE IF NOT EXISTS questions (
@@ -81,7 +92,10 @@ def init_db() -> None:
         )
 
 
-def seed_questions(json_path: Path = QUESTIONS_PATH) -> int:
+def seed_questions(
+    json_path: Path = QUESTIONS_PATH,
+    db_path: Path | None = None,
+) -> int:
     with json_path.open("r", encoding="utf-8") as f:
         questions = json.load(f)
 
@@ -110,7 +124,7 @@ def seed_questions(json_path: Path = QUESTIONS_PATH) -> int:
         for q in questions
     ]
 
-    with get_connection() as conn:
+    with get_connection(db_path) as conn:
         conn.executemany(sql, rows)
         # Ältere Kataloge bleiben sonst aktiv, auch wenn ihre ID nicht mehr in der Datei steht.
         ids = [q["question_id"] for q in questions]

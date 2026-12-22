@@ -6,6 +6,7 @@ import streamlit as st
 
 from src.db import init_db, seed_questions
 from src.engine import finish_quiz_run, record_answer_event, start_quiz_run
+from src.pipeline import run_check
 
 SUBJECTS = (
     ("math", "Mathematik", "Rechnen, Formen und kleine Rätsel", ":material/calculate:"),
@@ -238,6 +239,50 @@ def _render_setup_screen() -> None:
         )
         if st.session_state.get("start_error"):
             st.error(st.session_state["start_error"], icon=":material/error:")
+
+    _render_catalog_check()
+
+
+def _render_catalog_check() -> None:
+    with st.expander("Fragenbestand prüfen", icon=":material/rule:"):
+        st.caption(
+            "Liest den Fragenkatalog, sucht fehlende oder doppelte Angaben "
+            "und lädt die Fragen probeweise in eine eigene Datenbank."
+        )
+        if st.button(
+            "Prüfung starten",
+            key="run_check",
+            icon=":material/fact_check:",
+        ):
+            st.session_state["check_report"] = run_check()
+
+        report = st.session_state.get("check_report")
+        if not report:
+            return
+
+        if report["ok"]:
+            st.success(
+                f"{report['question_count']} Fragen geladen, {report['active']} davon aktiv.",
+                icon=":material/check_circle:",
+                title="Prüfung bestanden",
+            )
+        else:
+            st.error(
+                f"{len(report['errors'])} Fehler im Fragenkatalog.",
+                icon=":material/error:",
+                title="Prüfung nicht bestanden",
+            )
+
+        st.dataframe(
+            pd.DataFrame(report["subjects"]),
+            hide_index=True,
+            width="stretch",
+            alt="Anzahl der Fragen je Fach und Schwierigkeit",
+        )
+        for item in report["errors"]:
+            st.write(f"**{item['question_id']}:** {item['message']}")
+        for item in report["warnings"]:
+            st.caption(f"{item['question_id']}: {item['message']}")
 
 
 def _render_quiz_screen() -> None:

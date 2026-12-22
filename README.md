@@ -58,3 +58,33 @@ Bestanden ist ein Level ab 60 % richtiger Antworten. Danach steigt das Level, un
 Fremdsprachen und eine Mathe-Klassenstufe sind nicht im Fragenkatalog. Die Konsole bietet sie deshalb nicht an.
 
 Neue Fragen gehören nach `data/questions.json` und danach einmal neu in die Datenbank, zum Beispiel über einen Neustart der App in einem neuen Browser-Tab.
+
+## Fragen prüfen
+
+Die Datenpipeline liest `data/questions.json`, prüft jede Frage und lädt den Katalog in eine temporäre Datenbank. Die Spieldatenbank bleibt dabei unangetastet.
+
+Lokal:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.pipeline
+```
+
+In der Web-App steht dieselbe Prüfung unter „Fragenbestand prüfen“. Auf GitHub läuft sie bei jedem Push auf `main` als Workflow „Fragen prüfen“.
+
+Die Prüfung meldet einen Fehler, wenn eine ID oder ein Fragetext doppelt ist, eine Frage nicht genau vier verschiedene Antworten hat oder die richtige Antwort fehlt. Weicht die Anzahl je Fach und Stufe von 10 ab, gibt es einen Hinweis.
+
+## Streamlit Community Cloud
+
+Die App liegt in `https://github.com/richterdaniel1109-beep/quiz_app`. Community Cloud startet sie aus dem GitHub-Konto. Der Klick auf „Deploy“ bleibt in deinem Streamlit-Login.
+
+1. Öffne [share.streamlit.io](https://share.streamlit.io/).
+2. Wähle „Create app“ und danach „Yup, I have an app“.
+3. Repository: `richterdaniel1109-beep/quiz_app`
+4. Branch: `main`
+5. Main file path: `streamlit_app.py`
+6. Unter „Advanced settings“ Python **3.12** lassen.
+7. „Deploy“ klicken.
+
+Danach aktualisiert jeder Push auf `main` die veröffentlichte App. Der direkte Dateilink für „Paste GitHub URL“ lautet:
+
+`https://github.com/richterdaniel1109-beep/quiz_app/blob/main/streamlit_app.py`
