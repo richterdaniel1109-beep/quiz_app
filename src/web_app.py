@@ -280,8 +280,8 @@ def _render_shared_banner() -> None:
 def _render_setup_screen() -> None:
     st.title("Lern- und Quiz-Arena", icon=":material/school:")
     st.markdown(
-        "Schön, dass du da bist. Spiel allein oder gebt das Gerät weiter. "
-        "Zehn Fragen warten, und die vier Antworten stehen in jeder Runde an einer anderen Stelle."
+        "Schön, dass du da bist. Spiel allein oder gegen deine Freunde. "
+        "Zehn Fragen warten, vier Antworten und nur eine ist richtig. Viel Erfolg!"
     )
 
     _render_shared_banner()
@@ -496,6 +496,8 @@ def _render_feedback_screen() -> None:
 
 def _outcome_copy(correct: int, answered: int) -> tuple[str, str]:
     ratio = (correct / answered) if answered else 0.0
+    if ratio == 1.0:
+        return "Perfekt!", "Alle Antworten waren richtig. Super gemacht."
     if ratio >= 0.8:
         return "Stark gemacht", "Das sitzt. Die meisten Antworten waren richtig."
     if ratio >= 0.6:
