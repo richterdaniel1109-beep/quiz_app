@@ -173,6 +173,63 @@ def start_quiz_run(
     }
 
 
+def fresh_questions(questions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Kopiert die Fragen und mischt die Antworten für einen weiteren Spieler neu."""
+    fresh: list[dict[str, Any]] = []
+    for question in questions:
+        cloned = dict(question)
+        cloned["options"] = _shuffle_options(list(question.get("options") or []))
+        fresh.append(cloned)
+    return fresh
+
+
+def open_quiz_run(
+    player_id: str,
+    subject: str,
+    questions: list[dict[str, Any]],
+    target_difficulty: int = 1,
+    level_number: int = 1,
+    language_code: str | None = None,
+) -> dict[str, Any]:
+    """Legt einen Durchlauf mit einer bereits gewählten Fragenliste an."""
+    run_id = str(uuid.uuid4())
+    started_at = _utc_now_iso()
+    clamped_diff = max(1, min(3, int(target_difficulty)))
+
+    with get_connection() as conn:
+        conn.execute(
+            """
+            INSERT INTO quiz_runs (
+                run_id, player_id, subject, language_code, level_number,
+                target_difficulty, question_count, correct_count,
+                answered_count, score, passed, started_at, completed_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, 0, 0, 0, 0, ?, NULL)
+            """,
+            (
+                run_id,
+                player_id,
+                subject,
+                language_code,
+                int(level_number),
+                clamped_diff,
+                len(questions),
+                started_at,
+            ),
+        )
+
+    return {
+        "run_id": run_id,
+        "player_id": player_id,
+        "subject": subject,
+        "language_code": language_code,
+        "level_number": int(level_number),
+        "target_difficulty": clamped_diff,
+        "question_count": len(questions),
+        "started_at": started_at,
+        "questions": questions,
+    }
+
+
 def record_answer_event(
     run_id: str,
     question: dict[str, Any],

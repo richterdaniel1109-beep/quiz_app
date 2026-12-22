@@ -5,7 +5,13 @@ import pandas as pd
 import streamlit as st
 
 from src.db import init_db, seed_questions
-from src.engine import finish_quiz_run, record_answer_event, start_quiz_run
+from src.engine import (
+    finish_quiz_run,
+    fresh_questions,
+    open_quiz_run,
+    record_answer_event,
+    start_quiz_run,
+)
 from src.pipeline import run_check
 
 SUBJECTS = (
@@ -46,6 +52,13 @@ def _init_session_state() -> None:
     st.session_state.setdefault("start_error", None)
     st.session_state.setdefault("db_ready", False)
     st.session_state.setdefault("celebrated", False)
+    st.session_state.setdefault("multi_active", False)
+    st.session_state.setdefault("multi_names", [])
+    st.session_state.setdefault("multi_index", 0)
+    st.session_state.setdefault("multi_base", [])
+    st.session_state.setdefault("multi_results", [])
+    st.session_state.setdefault("multi_subject", "math")
+    st.session_state.setdefault("multi_difficulty", 1)
 
 
 def _subject_meta(code: str) -> tuple[str, str, str]:
@@ -74,13 +87,47 @@ def _choose_subject(code: str) -> None:
     st.session_state["chosen_subject"] = code
 
 
+def _player_names(count: int) -> list[str]:
+    names: list[str] = []
+    seen: dict[str, int] = {}
+    for index in range(count):
+        raw = (st.session_state.get(f"mp_name_{index}") or "").strip()
+        name = raw or f"Spieler {index + 1}"
+        seen[name] = seen.get(name, 0) + 1
+        if seen[name] > 1:
+            name = f"{name} {seen[name]}"
+        names.append(name)
+    return names
+
+
+def _arm_run(run_data: dict, player_name: str) -> None:
+    st.session_state["player_id"] = player_name
+    st.session_state["run_data"] = run_data
+    st.session_state["question_index"] = 0
+    st.session_state["answers_log"] = []
+    st.session_state["summary"] = None
+    st.session_state["total_elapsed_sec"] = 0.0
+    st.session_state["feedback"] = None
+    st.session_state["celebrated"] = False
+    st.session_state["question_start_perf"] = time.perf_counter()
+    st.session_state["screen"] = "quiz"
+
+
 def _start_quiz() -> None:
-    name = (st.session_state.get("player_name") or "").strip() or "Gast"
     subject = st.session_state.get("chosen_subject") or "math"
     label = st.session_state.get("difficulty_choice") or "Leicht"
     difficulty = DIFFICULTY_FROM_LABEL.get(label, 1)
+    multi = st.session_state.get("play_mode") == "Mehrspieler"
+    if multi:
+        count = int(st.session_state.get("player_count") or 2)
+        names = _player_names(count)
+        first_name = names[0]
+    else:
+        names = []
+        first_name = (st.session_state.get("player_name") or "").strip() or "Gast"
+
     run_data = start_quiz_run(
-        player_id=name,
+        player_id=first_name,
         subject=subject,
         level_number=1,
         target_difficulty=difficulty,
@@ -92,17 +139,48 @@ def _start_quiz() -> None:
         )
         return
 
-    st.session_state["player_id"] = name
-    st.session_state["run_data"] = run_data
-    st.session_state["question_index"] = 0
-    st.session_state["answers_log"] = []
-    st.session_state["summary"] = None
-    st.session_state["total_elapsed_sec"] = 0.0
-    st.session_state["feedback"] = None
     st.session_state["start_error"] = None
-    st.session_state["celebrated"] = False
-    st.session_state["question_start_perf"] = time.perf_counter()
-    st.session_state["screen"] = "quiz"
+    st.session_state["multi_active"] = multi
+    st.session_state["multi_names"] = names
+    st.session_state["multi_index"] = 0
+    st.session_state["multi_results"] = []
+    st.session_state["multi_subject"] = subject
+    st.session_state["multi_difficulty"] = difficulty
+    st.session_state["multi_base"] = [
+        {**question, "options": list(question.get("options") or [])}
+        for question in run_data["questions"]
+    ]
+    _arm_run(run_data, first_name)
+
+
+def _finish_current_player() -> None:
+    run_data = st.session_state["run_data"]
+    summary = finish_quiz_run(run_data["run_id"])
+    st.session_state["multi_results"].append(
+        {
+            "name": st.session_state["player_id"],
+            "summary": summary,
+            "answers_log": list(st.session_state["answers_log"]),
+            "total_elapsed_sec": st.session_state["total_elapsed_sec"],
+        }
+    )
+    if st.session_state["multi_index"] + 1 < len(st.session_state["multi_names"]):
+        st.session_state["screen"] = "handoff"
+        return
+    st.session_state["screen"] = "podium"
+
+
+def _begin_next_player() -> None:
+    index = st.session_state["multi_index"] + 1
+    name = st.session_state["multi_names"][index]
+    run_data = open_quiz_run(
+        player_id=name,
+        subject=st.session_state["multi_subject"],
+        questions=fresh_questions(st.session_state["multi_base"]),
+        target_difficulty=st.session_state["multi_difficulty"],
+    )
+    st.session_state["multi_index"] = index
+    _arm_run(run_data, name)
 
 
 def _submit_answer(option: str) -> None:
@@ -133,6 +211,16 @@ def _submit_answer(option: str) -> None:
             "difficulty_label": DIFFICULTY_LABELS.get(tier, str(tier)),
         }
     )
+    if st.session_state.get("multi_active"):
+        nxt = idx + 1
+        if nxt >= len(run_data["questions"]):
+            _finish_current_player()
+            return
+        st.session_state["question_index"] = nxt
+        st.session_state["question_start_perf"] = time.perf_counter()
+        st.session_state["screen"] = "quiz"
+        return
+
     st.session_state["feedback"] = st.session_state["answers_log"][-1]
     st.session_state["screen"] = "feedback"
 
@@ -159,6 +247,11 @@ def _back_to_setup() -> None:
     st.session_state["feedback"] = None
     st.session_state["question_start_perf"] = None
     st.session_state["celebrated"] = False
+    st.session_state["multi_active"] = False
+    st.session_state["multi_names"] = []
+    st.session_state["multi_index"] = 0
+    st.session_state["multi_base"] = []
+    st.session_state["multi_results"] = []
 
 
 def _ensure_db() -> None:
@@ -187,19 +280,44 @@ def _render_shared_banner() -> None:
 def _render_setup_screen() -> None:
     st.title("Lern- und Quiz-Arena", icon=":material/school:")
     st.markdown(
-        "Schön, dass du da bist. Such dir ein Fach und eine Stufe aus. "
+        "Schön, dass du da bist. Spiel allein oder gebt das Gerät weiter. "
         "Zehn Fragen warten, und die vier Antworten stehen in jeder Runde an einer anderen Stelle."
     )
 
     _render_shared_banner()
 
     with st.container(border=True):
-        st.text_input(
-            "Dein Name",
-            key="player_name",
-            placeholder="Gast",
-            persist_state="session",
+        st.segmented_control(
+            "Spielart",
+            options=["Allein", "Mehrspieler"],
+            default="Allein",
+            required=True,
+            key="play_mode",
+            width="stretch",
         )
+        if st.session_state.get("play_mode") == "Mehrspieler":
+            st.segmented_control(
+                "Anzahl der Spieler",
+                options=["2", "3", "4", "5", "6"],
+                default="2",
+                required=True,
+                key="player_count",
+                width="stretch",
+            )
+            player_count = int(st.session_state.get("player_count") or 2)
+            for index in range(player_count):
+                st.text_input(
+                    f"Name von Spieler {index + 1}",
+                    key=f"mp_name_{index}",
+                    placeholder=f"Spieler {index + 1}",
+                )
+        else:
+            st.text_input(
+                "Dein Name",
+                key="player_name",
+                placeholder="Gast",
+                persist_state="session",
+            )
         chosen = st.session_state["chosen_subject"]
         chosen_label, _, _ = _subject_meta(chosen)
         st.caption(f"Ausgewählt: {chosen_label}")
@@ -304,7 +422,13 @@ def _render_quiz_screen() -> None:
     name = st.session_state.get("player_id") or "Gast"
 
     st.progress(idx / len(questions), text=f"Frage {idx + 1} von {len(questions)}")
-    st.caption(f"{name} · {subject_label}")
+    if st.session_state.get("multi_active"):
+        seat = st.session_state["multi_index"] + 1
+        total_players = len(st.session_state["multi_names"])
+        st.badge(name, icon=":material/person:", color="primary")
+        st.caption(f"Spieler {seat} von {total_players} · {subject_label}")
+    else:
+        st.caption(f"{name} · {subject_label}")
 
     with st.container(border=True):
         st.badge(
@@ -417,17 +541,6 @@ def _render_charts(answers_log: list[dict]) -> None:
         height=280,
         alt="Antwortzeit je Frage, getrennt nach richtigen und falschen Antworten",
     )
-    st.echarts_chart(
-        {
-            "tooltip": {"trigger": "axis"},
-            "dataset": {"source": frame[["Frage", "Sekunden"]]},
-            "xAxis": {"type": "category", "name": "Frage"},
-            "yAxis": {"name": "Sekunden"},
-            "series": [{"type": "bar", "encode": {"x": "Frage", "y": "Sekunden"}}],
-        },
-        height=280,
-        alt="Sekunden pro Frage, von der ersten bis zur letzten",
-    )
 
 
 def _share_text(summary: dict, subject_label: str, total_sec: float) -> str:
@@ -512,6 +625,134 @@ def _render_summary_screen() -> None:
     )
 
 
+def _ranked_results(results: list[dict]) -> list[tuple[int, dict]]:
+    def sort_key(item: dict) -> tuple:
+        summary = item["summary"]
+        return (
+            -int(summary.get("score", 0)),
+            -int(summary.get("correct_count", 0)),
+            float(item.get("total_elapsed_sec") or 0),
+        )
+
+    ordered = sorted(results, key=sort_key)
+    ranked: list[tuple[int, dict]] = []
+    last_key = None
+    place = 0
+    for index, item in enumerate(ordered, start=1):
+        key = sort_key(item)
+        if key != last_key:
+            place = index
+            last_key = key
+        ranked.append((place, item))
+    return ranked
+
+
+def _podium_card(column, place: int, result: dict) -> None:
+    heights = {1: 250, 2: 200, 3: 170}
+    colors = {1: "orange", 2: "blue", 3: "green"}
+    summary = result["summary"]
+    with column.container(border=True, height=heights.get(place, 160)):
+        st.badge(
+            f"Platz {place}",
+            icon=":material/emoji_events:" if place == 1 else ":material/military_tech:",
+            color=colors.get(place, "gray"),
+        )
+        st.subheader(result["name"])
+        st.metric("Punkte", int(summary.get("score", 0)))
+        st.caption(
+            f"{summary.get('correct_count', 0)} von {summary.get('answered_count', 0)} richtig · "
+            f"{_format_duration(result['total_elapsed_sec'])}"
+        )
+
+
+def _render_handoff_screen() -> None:
+    names = st.session_state["multi_names"]
+    done_name = names[st.session_state["multi_index"]]
+    next_name = names[st.session_state["multi_index"] + 1]
+    st.title(f"Danke, {done_name}.", icon=":material/handshake:")
+    st.markdown(
+        f"Als Nächstes ist **{next_name}** dran. Gebt das Gerät weiter. "
+        "Die Lösungen bleiben bis zum Schluss verdeckt."
+    )
+    st.button(
+        f"{next_name} ist bereit",
+        key="ready_next",
+        type="primary",
+        icon=":material/play_arrow:",
+        width="stretch",
+        on_click=_begin_next_player,
+    )
+
+
+def _render_podium_screen() -> None:
+    results = st.session_state["multi_results"]
+    ranked = _ranked_results(results)
+    subject_label, _, _ = _subject_meta(st.session_state.get("multi_subject") or "math")
+    leaders = [item for place, item in ranked if place == ranked[0][0]]
+    if len(leaders) == 1 and not st.session_state["celebrated"]:
+        st.balloons()
+        st.session_state["celebrated"] = True
+
+    title = leaders[0]["name"] if len(leaders) == 1 else "Gleichstand an der Spitze"
+    st.title(title, icon=":material/emoji_events:")
+    st.markdown(f"Das Treppchen für {subject_label}. Alle haben dieselben zehn Fragen bekommen.")
+    st.caption(
+        "Gewertet wird die Punktzahl. Bei Gleichstand zählen zuerst die richtigen Antworten, dann die Zeit."
+    )
+
+    if len(ranked) == 2:
+        columns = st.columns(2, vertical_alignment="bottom")
+        _podium_card(columns[0], ranked[0][0], ranked[0][1])
+        _podium_card(columns[1], ranked[1][0], ranked[1][1])
+    else:
+        columns = st.columns(3, vertical_alignment="bottom")
+        _podium_card(columns[1], ranked[0][0], ranked[0][1])
+        _podium_card(columns[0], ranked[1][0], ranked[1][1])
+        if len(ranked) > 2:
+            _podium_card(columns[2], ranked[2][0], ranked[2][1])
+
+    if len(ranked) > 3:
+        st.subheader("Auch dabei", icon=":material/groups:")
+        for place, result in ranked[3:]:
+            summary = result["summary"]
+            st.markdown(
+                f"**Platz {place} · {result['name']}** · {summary.get('score', 0)} Punkte · "
+                f"{summary.get('correct_count', 0)} richtig · "
+                f"{_format_duration(result['total_elapsed_sec'])}"
+            )
+
+    st.subheader("Die Lösungen", icon=":material/fact_check:")
+    question_count = len(results[0]["answers_log"])
+    for number in range(question_count):
+        sample = results[0]["answers_log"][number]
+        with st.container(border=True):
+            st.markdown(f"**Frage {number + 1}**")
+            st.write(sample["prompt"])
+            st.caption(f"Lösung: {sample['correct_answer']}")
+            for result in results:
+                item = result["answers_log"][number]
+                mark = "Richtig" if item["is_correct"] else "Falsch"
+                st.caption(f"{result['name']}: {item['user_answer']} · {mark}")
+
+    lines = [f"Siegertreppchen · {subject_label}"]
+    for place, result in ranked:
+        summary = result["summary"]
+        lines.append(
+            f"{place}. {result['name']} · {summary.get('score', 0)} Punkte · "
+            f"{summary.get('correct_count', 0)} von {summary.get('answered_count', 0)}"
+        )
+    st.subheader("Ergebnis teilen", icon=":material/ios_share:")
+    st.code("\n".join(lines), language="text")
+    st.button(
+        "Noch eine Runde",
+        key="another_round",
+        type="primary",
+        icon=":material/replay:",
+        width="stretch",
+        on_click=_back_to_setup,
+    )
+
+
 def main() -> None:
     st.set_page_config(
         page_title="Lern- und Quiz-Arena",
@@ -521,16 +762,22 @@ def main() -> None:
     _init_session_state()
     _ensure_db()
 
-    if st.session_state["screen"] != "setup" and not st.session_state.get("run_data"):
-        st.session_state["screen"] = "setup"
-
     screen = st.session_state["screen"]
+    needs_run = screen in {"quiz", "feedback", "summary"}
+    if needs_run and not st.session_state.get("run_data"):
+        st.session_state["screen"] = "setup"
+        screen = "setup"
+
     if screen == "setup":
         _render_setup_screen()
     elif screen == "quiz":
         _render_quiz_screen()
     elif screen == "feedback":
         _render_feedback_screen()
+    elif screen == "handoff":
+        _render_handoff_screen()
+    elif screen == "podium":
+        _render_podium_screen()
     elif screen == "summary":
         _render_summary_screen()
 

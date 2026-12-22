@@ -1,90 +1,63 @@
 # Lern- und Quiz-Arena
 
-Ein kleines Lernquiz mit 180 Multiple-Choice-Fragen. Jede Frage hat vier Antworten. Es gibt eine Web-Oberfläche und eine Konsole.
+Schön, dass du da bist. Such dir ein Fach aus, stell die Stufe ein und leg los. Zehn Fragen warten, jede mit vier Antworten. In jeder neuen Runde stehen die Antworten an einer anderen Stelle, also hilft Auswendiglernen der Position nicht.
 
-## Fächer
+## Die Fächer
 
-Je 30 Fragen, aufgeteilt in leicht, mittel und schwer (je 10):
+In jedem Fach liegen 30 Fragen: 10 leichte, 10 mittlere und 10 schwere.
 
-- Mathematik
-- Erdkunde
-- Biologie
-- Physik
-- Film
-- Sport
+| Fach | Worum es geht |
+| --- | --- |
+| Mathematik | Rechnen, Formen und kleine Rätsel |
+| Erdkunde | Länder, Flüsse und Hauptstädte |
+| Biologie | Körper, Tiere und Pflanzen |
+| Physik | Kräfte, Licht und Energie |
+| Film | Regie, Figuren und Filmgeschichte |
+| Sport | Regeln, Rekorde und Turniere |
 
-Die Fragen stehen in `data/questions.json`. Beim Start werden sie in `data/quiz_analytics.db` geladen. Einträge, die nicht mehr in der Datei stehen, werden inaktiv und kommen nicht mehr ins Quiz. In derselben Datenbank liegen die Spielstände und Antwortzeiten.
+## Allein spielen
 
-## Antworten mischen
+1. Lass die Spielart auf „Allein“.
+2. Trag deinen Namen ein. Lässt du das Feld leer, spielst du als Gast.
+3. Wähl ein Fach auf der Karte.
+4. Stell Leicht, Mittel oder Schwer ein.
+5. Tippe auf „Quiz starten“.
+6. Eine Antwort ist ein Klick auf das Kästchen.
+7. Danach siehst du, ob es richtig war, und am Ende Punkte, Zeit und deine Runde.
 
-Zu Beginn jeder Runde mischt das Programm die vier Antworten. Die Reihenfolge bleibt für diese Frage stabil, bis die Runde vorbei ist. Die nächste Runde mischt neu. Gewertet wird der Antworttext, nicht die Position.
+## Mehrspieler
 
-## Installation
+Bis zu sechs Personen raten am selben Gerät, eine nach der anderen.
 
-Im Projektordner, mit dem vorhandenen virtuellen Environment:
+1. Stell die Spielart auf „Mehrspieler“ und wähl 2 bis 6 Spieler.
+2. Tragt eure Namen ein. Ein leeres Feld heißt Spieler 1, Spieler 2 und so weiter.
+3. Wählt gemeinsam Fach und Schwierigkeit.
+4. Spieler 1 beantwortet alle zehn Fragen. Danach kommt Spieler 2, dann der nächste.
+5. Unterwegs gibt es kein Richtig und kein Falsch. So hat jede Person dieselbe Chance.
+6. Alle bekommen dieselben Fragen. Die Antworten stehen bei jedem Spieler an einer anderen Stelle.
+7. Wenn die letzte Person fertig ist, kommt das Siegertreppchen. Die Lösungen stehen darunter.
 
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+Die Punktzahl entscheidet. Bei Gleichstand zählen zuerst die richtigen Antworten, dann die kürzere Zeit.
 
-## Web-App starten
+Hell und Dunkel schaltest du in den Streamlit-Einstellungen. Die Fläche ist warm und papierfarben, die Knöpfe türkis.
 
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run src\web_app.py
-```
+Unter „Fragenbestand prüfen“ kannst du nachsehen, ob der Fragenkatalog vollständig ist.
 
-Im Browser:
+## Mitspielen am eigenen Rechner
 
-1. Namen eintragen. Leer lassen gilt als Gast.
-2. Ein Fach auf der Karte wählen.
-3. Leicht, Mittel oder Schwer einstellen.
-4. Quiz starten. Eine Antwort ist ein Klick auf das Kästchen.
-5. Nach jeder Frage siehst du, ob sie richtig war, und danach das Ergebnis.
-
-Hell und Dunkel schaltest du in den Streamlit-Einstellungen. Die Oberfläche ist warm und papierfarben, die Knöpfe sind türkis.
-
-## Konsole starten
-
-```powershell
-.\.venv\Scripts\python.exe -m src.app
-```
-
-Die Konsole fragt das Fach ab und spielt Level mit je 10 Fragen. Antworten gibst du als Buchstabe (A–D), als Zahl (1–4) oder als Text ein.
-
-Bestanden ist ein Level ab 60 % richtiger Antworten. Danach steigt das Level, und die Schwierigkeit geht höchstens bis 3. Darunter bleibt das Level auf derselben Stufe.
-
-## Hinweise
-
-Fremdsprachen und eine Mathe-Klassenstufe sind nicht im Fragenkatalog. Die Konsole bietet sie deshalb nicht an.
-
-Neue Fragen gehören nach `data/questions.json` und danach einmal neu in die Datenbank, zum Beispiel über einen Neustart der App in einem neuen Browser-Tab.
-
-## Fragen prüfen
-
-Die Datenpipeline liest `data/questions.json`, prüft jede Frage und lädt den Katalog in eine temporäre Datenbank. Die Spieldatenbank bleibt dabei unangetastet.
-
-Lokal:
+Python 3.12 und die Pakete aus `requirements.txt` reichen.
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.pipeline
+python -m pip install -r requirements.txt
+python -m streamlit run streamlit_app.py
 ```
 
-In der Web-App steht dieselbe Prüfung unter „Fragenbestand prüfen“. Auf GitHub läuft sie bei jedem Push auf `main` als Workflow „Fragen prüfen“.
+Unter Windows öffnet ein Doppelklick auf `Start_Test.bat` die App im Browser. Das schwarze Fenster bleibt offen, solange du spielst.
 
-Die Prüfung meldet einen Fehler, wenn eine ID oder ein Fragetext doppelt ist, eine Frage nicht genau vier verschiedene Antworten hat oder die richtige Antwort fehlt. Weicht die Anzahl je Fach und Stufe von 10 ab, gibt es einen Hinweis.
+Wer lieber in der Konsole rät, startet:
 
-## Streamlit Community Cloud
+```powershell
+python -m src.app
+```
 
-Die App liegt in `https://github.com/richterdaniel1109-beep/quiz_app`. Community Cloud startet sie aus dem GitHub-Konto. Der Klick auf „Deploy“ bleibt in deinem Streamlit-Login.
-
-1. Öffne [share.streamlit.io](https://share.streamlit.io/).
-2. Wähle „Create app“ und danach „Yup, I have an app“.
-3. Repository: `richterdaniel1109-beep/quiz_app`
-4. Branch: `main`
-5. Main file path: `streamlit_app.py`
-6. Unter „Advanced settings“ Python **3.12** lassen.
-7. „Deploy“ klicken.
-
-Danach aktualisiert jeder Push auf `main` die veröffentlichte App. Der direkte Dateilink für „Paste GitHub URL“ lautet:
-
-`https://github.com/richterdaniel1109-beep/quiz_app/blob/main/streamlit_app.py`
+Dort gibst du die Antwort als Buchstaben A–D, als Zahl 1–4 oder als Text ein. Ab 60 Prozent richtigen Antworten ist das Level geschafft, und die nächste Stufe wartet.
