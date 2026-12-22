@@ -1,0 +1,3242 @@
+[
+  {
+    "question_id": "math_easy_001",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "arithmetic",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist 7 × 8?",
+    "options": [
+      "54",
+      "56",
+      "63",
+      "48"
+    ],
+    "correct_answer": "56",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_002",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "roots",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Wurzel aus 81?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "11"
+    ],
+    "correct_answer": "9",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_003",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "geometry",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Winkelsumme im Dreieck?",
+    "options": [
+      "90°",
+      "270°",
+      "180°",
+      "360°"
+    ],
+    "correct_answer": "180°",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_004",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "percentages",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viel sind 25 % von 200?",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "75"
+    ],
+    "correct_answer": "50",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_005",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "geometry",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Ecken hat ein Sechseck?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "4"
+    ],
+    "correct_answer": "6",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_006",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "fractions",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist ½ + ¼?",
+    "options": [
+      "½",
+      "⅔",
+      "¾",
+      "1"
+    ],
+    "correct_answer": "¾",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_007",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "number_theory",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die kleinste Primzahl?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correct_answer": "2",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_008",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "geometry",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist der Umfang eines Quadrats mit 5 cm Seitenlänge?",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "correct_answer": "20 cm",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_009",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "arithmetic",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist 15 − (−5)?",
+    "options": [
+      "10",
+      "20",
+      "15",
+      "−10"
+    ],
+    "correct_answer": "20",
+    "is_active": true
+  },
+  {
+    "question_id": "math_easy_010",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "place_value",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Nullen hat eine Million?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correct_answer": "6",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_001",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "equations",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Löse 2x + 6 = 20.",
+    "options": [
+      "x = 5",
+      "x = 7",
+      "x = 8",
+      "x = 13"
+    ],
+    "correct_answer": "x = 7",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_002",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "geometry",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Fläche eines Kreises mit Radius 3?",
+    "options": [
+      "6π",
+      "9π",
+      "3π",
+      "12π"
+    ],
+    "correct_answer": "9π",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_003",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "pythagoras",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lang ist die Hypotenuse bei den Katheten 3 und 4?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correct_answer": "5",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_004",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "powers",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist 2¹⁰?",
+    "options": [
+      "512",
+      "2048",
+      "1024",
+      "256"
+    ],
+    "correct_answer": "1024",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_005",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "calculus",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Ableitung von x³?",
+    "options": [
+      "3x",
+      "x²",
+      "3x²",
+      "2x³"
+    ],
+    "correct_answer": "3x²",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_006",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "combinatorics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist 5! (Fakultät)?",
+    "options": [
+      "25",
+      "60",
+      "120",
+      "720"
+    ],
+    "correct_answer": "120",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_007",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "quadratic_equations",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Löse x² − 5x + 6 = 0.",
+    "options": [
+      "x = 1 und x = 6",
+      "x = 2 und x = 3",
+      "x = −2 und x = −3",
+      "x = 0 und x = 5"
+    ],
+    "correct_answer": "x = 2 und x = 3",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_008",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "statistics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist der Mittelwert von 4, 8, 15, 21, 12?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "14"
+    ],
+    "correct_answer": "12",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_009",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "geometry",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Diagonalen hat ein Sechseck?",
+    "options": [
+      "6",
+      "12",
+      "9",
+      "15"
+    ],
+    "correct_answer": "9",
+    "is_active": true
+  },
+  {
+    "question_id": "math_med_010",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "logarithms",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist log₁₀(1000)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "100"
+    ],
+    "correct_answer": "3",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_001",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "calculus",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist das Integral von 2x dx?",
+    "options": [
+      "2x² + C",
+      "x² + C",
+      "x + C",
+      "2x + C"
+    ],
+    "correct_answer": "x² + C",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_002",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "calculus",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Ableitung von e^(2x)?",
+    "options": [
+      "e^(2x)",
+      "2e^x",
+      "2·e^(2x)",
+      "e^(x²)"
+    ],
+    "correct_answer": "2·e^(2x)",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_003",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "series",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Summe aller Zahlen von 1 bis 100?",
+    "options": [
+      "5000",
+      "5050",
+      "5100",
+      "4950"
+    ],
+    "correct_answer": "5050",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_004",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "analysis",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lautet die Eulersche Identität?",
+    "options": [
+      "e^(iπ) − 1 = 0",
+      "e^(iπ) + 1 = 0",
+      "e^(π) + 1 = 0",
+      "e^(i) + π = 0"
+    ],
+    "correct_answer": "e^(iπ) + 1 = 0",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_005",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "linear_algebra",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Determinante der Matrix [[2,3],[1,4]]?",
+    "options": [
+      "8",
+      "11",
+      "5",
+      "−5"
+    ],
+    "correct_answer": "5",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_006",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "probability",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln zwei Sechsen zu würfeln?",
+    "options": [
+      "1/6",
+      "1/12",
+      "1/36",
+      "1/18"
+    ],
+    "correct_answer": "1/36",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_007",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "limits",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wogegen konvergiert (1 + 1/n)ⁿ für n → ∞?",
+    "options": [
+      "gegen 1",
+      "gegen π",
+      "gegen e ≈ 2,718",
+      "gegen ∞"
+    ],
+    "correct_answer": "gegen e ≈ 2,718",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_008",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "history_of_math",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer bewies, dass es unendlich viele Primzahlen gibt?",
+    "options": [
+      "Pythagoras",
+      "Euklid",
+      "Archimedes",
+      "Gauss"
+    ],
+    "correct_answer": "Euklid",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_009",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "combinatorics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Möglichkeiten gibt es, 3 aus 10 Elementen auszuwählen?",
+    "options": [
+      "30",
+      "720",
+      "120",
+      "1000"
+    ],
+    "correct_answer": "120",
+    "is_active": true
+  },
+  {
+    "question_id": "math_hard_010",
+    "subject": "math",
+    "language_code": null,
+    "subtopic": "series",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wogegen konvergiert 1 + ½ + ¼ + ⅛ + …?",
+    "options": [
+      "gegen 1",
+      "gegen ∞",
+      "gegen 2",
+      "gegen 1,5"
+    ],
+    "correct_answer": "gegen 2",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_001",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Frankreich?",
+    "options": [
+      "Lyon",
+      "Paris",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "correct_answer": "Paris",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_002",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "oceans",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Ozean ist der größte?",
+    "options": [
+      "Atlantik",
+      "Indischer Ozean",
+      "Pazifik",
+      "Arktischer Ozean"
+    ],
+    "correct_answer": "Pazifik",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_003",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "mountains",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher ist der höchste Berg der Erde?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Kilimandscharo",
+      "Mont Blanc"
+    ],
+    "correct_answer": "Mount Everest",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_004",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "continents",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Kontinente gibt es?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "7",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_005",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Italien?",
+    "options": [
+      "Mailand",
+      "Neapel",
+      "Rom",
+      "Florenz"
+    ],
+    "correct_answer": "Rom",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_006",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "countries",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Land ist flächenmäßig das größte?",
+    "options": [
+      "Kanada",
+      "China",
+      "Russland",
+      "USA"
+    ],
+    "correct_answer": "Russland",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_007",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "rivers",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Fluss fließt durch Köln?",
+    "options": [
+      "Elbe",
+      "Rhein",
+      "Donau",
+      "Main"
+    ],
+    "correct_answer": "Rhein",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_008",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "deserts",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welche ist die größte heiße Wüste der Erde?",
+    "options": [
+      "Gobi",
+      "Kalahari",
+      "Sahara",
+      "Atacama"
+    ],
+    "correct_answer": "Sahara",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_009",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "countries",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Land hat die Form eines Stiefels?",
+    "options": [
+      "Griechenland",
+      "Italien",
+      "Spanien",
+      "Portugal"
+    ],
+    "correct_answer": "Italien",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_easy_010",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Spanien?",
+    "options": [
+      "Barcelona",
+      "Sevilla",
+      "Madrid",
+      "Valencia"
+    ],
+    "correct_answer": "Madrid",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_001",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Australien?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correct_answer": "Canberra",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_002",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "rivers",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher ist der längste Fluss Afrikas?",
+    "options": [
+      "Kongo",
+      "Nil",
+      "Niger",
+      "Sambesi"
+    ],
+    "correct_answer": "Nil",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_003",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Kanada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_004",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "straits",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Meerenge trennt Europa und Afrika im Westen des Mittelmeers?",
+    "options": [
+      "Bosporus",
+      "Dardanellen",
+      "Straße von Gibraltar",
+      "Suezkanal"
+    ],
+    "correct_answer": "Straße von Gibraltar",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_005",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "mountains",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der höchste Berg Deutschlands?",
+    "options": [
+      "Watzmann",
+      "Zugspitze",
+      "Feldberg",
+      "Brocken"
+    ],
+    "correct_answer": "Zugspitze",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_006",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "lakes",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher ist der größte See Afrikas?",
+    "options": [
+      "Tanganjikasee",
+      "Victoriasee",
+      "Malawisee",
+      "Tschadsee"
+    ],
+    "correct_answer": "Victoriasee",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_007",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Brasilien?",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Salvador"
+    ],
+    "correct_answer": "Brasília",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_008",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "rivers",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "In welches Meer mündet die Donau?",
+    "options": [
+      "Mittelmeer",
+      "Schwarzes Meer",
+      "Nordsee",
+      "Kaspisches Meer"
+    ],
+    "correct_answer": "Schwarzes Meer",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_009",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "population",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Land hat die meisten Einwohner?",
+    "options": [
+      "China",
+      "Indien",
+      "USA",
+      "Indonesien"
+    ],
+    "correct_answer": "Indien",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_med_010",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt der Türkei?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Antalya"
+    ],
+    "correct_answer": "Ankara",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_001",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Myanmar?",
+    "options": [
+      "Yangon",
+      "Naypyidaw",
+      "Mandalay",
+      "Bago"
+    ],
+    "correct_answer": "Naypyidaw",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_002",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "oceans",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt die tiefste bekannte Stelle der Weltmeere?",
+    "options": [
+      "Tonga-Graben",
+      "Marianengraben",
+      "Puerto-Rico-Graben",
+      "Java-Graben"
+    ],
+    "correct_answer": "Marianengraben",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_003",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "rivers",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Fluss führt die größte Wassermenge der Erde?",
+    "options": [
+      "Nil",
+      "Jangtse",
+      "Amazonas",
+      "Kongo"
+    ],
+    "correct_answer": "Amazonas",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_004",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Hauptstadt von Kasachstan?",
+    "options": [
+      "Almaty",
+      "Astana",
+      "Schymkent",
+      "Karaganda"
+    ],
+    "correct_answer": "Astana",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_005",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "timezones",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Land hat durch seine Überseegebiete die meisten Zeitzonen?",
+    "options": [
+      "USA",
+      "Russland",
+      "Frankreich",
+      "Großbritannien"
+    ],
+    "correct_answer": "Frankreich",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_006",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "mountains",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der höchste Berg Afrikas?",
+    "options": [
+      "Mount Kenya",
+      "Kilimandscharo",
+      "Ruwenzori",
+      "Atlas"
+    ],
+    "correct_answer": "Kilimandscharo",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_007",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "lakes",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Zwischen welchen beiden Ländern liegt der Titicacasee?",
+    "options": [
+      "Chile und Argentinien",
+      "Peru und Bolivien",
+      "Ecuador und Kolumbien",
+      "Brasilien und Peru"
+    ],
+    "correct_answer": "Peru und Bolivien",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_008",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "lakes",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist der größte Binnensee der Erde?",
+    "options": [
+      "Baikalsee",
+      "Kaspisches Meer",
+      "Victoriasee",
+      "Oberer See"
+    ],
+    "correct_answer": "Kaspisches Meer",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_009",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "deserts",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Wüste in Südamerika gilt als die trockenste außerhalb der Polargebiete?",
+    "options": [
+      "Patagonische Wüste",
+      "Atacama",
+      "Monte",
+      "Sechura"
+    ],
+    "correct_answer": "Atacama",
+    "is_active": true
+  },
+  {
+    "question_id": "geography_hard_010",
+    "subject": "geography",
+    "language_code": null,
+    "subtopic": "capitals",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist der Verwaltungssitz von Sri Lanka?",
+    "options": [
+      "Colombo",
+      "Sri Jayawardenepura Kotte",
+      "Kandy",
+      "Galle"
+    ],
+    "correct_answer": "Sri Jayawardenepura Kotte",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_001",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Organ pumpt das Blut durch den Körper?",
+    "options": [
+      "Lunge",
+      "Herz",
+      "Leber",
+      "Niere"
+    ],
+    "correct_answer": "Herz",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_002",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "botany",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Gas nehmen Pflanzen bei der Photosynthese auf?",
+    "options": [
+      "Sauerstoff",
+      "Stickstoff",
+      "Kohlenstoffdioxid (CO₂)",
+      "Wasserstoff"
+    ],
+    "correct_answer": "Kohlenstoffdioxid (CO₂)",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_003",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "zoology",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Beine hat ein Insekt?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct_answer": "6",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_004",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "botany",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der grüne Farbstoff der Pflanzen?",
+    "options": [
+      "Karotin",
+      "Chlorophyll",
+      "Hämoglobin",
+      "Melanin"
+    ],
+    "correct_answer": "Chlorophyll",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_005",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist das größte Organ des Menschen?",
+    "options": [
+      "Leber",
+      "Haut",
+      "Darm",
+      "Lunge"
+    ],
+    "correct_answer": "Haut",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_006",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Gas atmen wir zum Leben ein?",
+    "options": [
+      "CO₂",
+      "Stickstoff",
+      "Sauerstoff",
+      "Helium"
+    ],
+    "correct_answer": "Sauerstoff",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_007",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "ecology",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie nennt man Tiere, die nur Pflanzen fressen?",
+    "options": [
+      "Fleischfresser",
+      "Pflanzenfresser (Herbivoren)",
+      "Allesfresser",
+      "Aasfresser"
+    ],
+    "correct_answer": "Pflanzenfresser (Herbivoren)",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_008",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "zoology",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was wird aus einer Raupe?",
+    "options": [
+      "Libelle",
+      "Käfer",
+      "Schmetterling",
+      "Fliege"
+    ],
+    "correct_answer": "Schmetterling",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_009",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Zähne hat ein erwachsener Mensch (mit Weisheitszähnen)?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "correct_answer": "32",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_easy_010",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "zoology",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Säugetier kann aktiv fliegen?",
+    "options": [
+      "Flughörnchen",
+      "Fledermaus",
+      "Pinguin",
+      "Känguru"
+    ],
+    "correct_answer": "Fledermaus",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_001",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "cell_biology",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Zellorganell erzeugt die meiste Energie?",
+    "options": [
+      "Zellkern",
+      "Mitochondrien",
+      "Ribosomen",
+      "Golgi-Apparat"
+    ],
+    "correct_answer": "Mitochondrien",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_002",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welche vier Basen enthält die DNA?",
+    "options": [
+      "A, U, G, C",
+      "Adenin, Thymin, Guanin, Cytosin",
+      "A, T, G, U",
+      "nur A und T"
+    ],
+    "correct_answer": "Adenin, Thymin, Guanin, Cytosin",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_003",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt das bekannteste Blutgruppensystem?",
+    "options": [
+      "Rhesus-System",
+      "AB0-System",
+      "Kell-System",
+      "Duffy-System"
+    ],
+    "correct_answer": "AB0-System",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_004",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "cell_biology",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt die Teilung normaler Körperzellen?",
+    "options": [
+      "Meiose",
+      "Mitose",
+      "Amitose",
+      "Cytokinese"
+    ],
+    "correct_answer": "Mitose",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_005",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Vitamin bildet die Haut bei Sonnenlicht?",
+    "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin B12"
+    ],
+    "correct_answer": "Vitamin D",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_006",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Chromosomen hat der Mensch?",
+    "options": [
+      "23",
+      "46",
+      "48",
+      "44"
+    ],
+    "correct_answer": "46",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_007",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was transportieren die roten Blutkörperchen?",
+    "options": [
+      "Nährstoffe",
+      "Sauerstoff",
+      "Hormone",
+      "Abwehrstoffe"
+    ],
+    "correct_answer": "Sauerstoff",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_008",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "evolution",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer begründete die Evolutionstheorie durch natürliche Selektion?",
+    "options": [
+      "Lamarck",
+      "Charles Darwin",
+      "Mendel",
+      "Wallace"
+    ],
+    "correct_answer": "Charles Darwin",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_009",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "human_body",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Hormon senkt den Blutzuckerspiegel?",
+    "options": [
+      "Glucagon",
+      "Adrenalin",
+      "Insulin",
+      "Cortisol"
+    ],
+    "correct_answer": "Insulin",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_med_010",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "ecology",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie nennt man Organismen, die tote Biomasse abbauen?",
+    "options": [
+      "Produzenten",
+      "Konsumenten",
+      "Destruenten (Zersetzer)",
+      "Parasiten"
+    ],
+    "correct_answer": "Destruenten (Zersetzer)",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_001",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "botany",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Aus welchen zwei Phasen besteht die Photosynthese?",
+    "options": [
+      "Glykolyse und Citratzyklus",
+      "Lichtreaktion und Calvin-Zyklus",
+      "Transkription und Translation",
+      "Mitose und Meiose"
+    ],
+    "correct_answer": "Lichtreaktion und Calvin-Zyklus",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_002",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "cell_biology",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Zellorganellen bauen Proteine zusammen?",
+    "options": [
+      "Mitochondrien",
+      "Ribosomen",
+      "Lysosomen",
+      "Peroxisomen"
+    ],
+    "correct_answer": "Ribosomen",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_003",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist das Ergebnis der Meiose?",
+    "options": [
+      "Körperzellen",
+      "Keimzellen mit haploidem Chromosomensatz",
+      "diploide Zellen",
+      "Stammzellen"
+    ],
+    "correct_answer": "Keimzellen mit haploidem Chromosomensatz",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_004",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer entdeckte die Vererbungsregeln?",
+    "options": [
+      "Darwin",
+      "Gregor Mendel",
+      "Watson",
+      "Crick"
+    ],
+    "correct_answer": "Gregor Mendel",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_005",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Enzym verknüpft bei der DNA-Replikation die Nukleotide?",
+    "options": [
+      "Helicase",
+      "Ligase",
+      "DNA-Polymerase",
+      "Primase"
+    ],
+    "correct_answer": "DNA-Polymerase",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_006",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "cell_biology",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wofür steht ATP?",
+    "options": [
+      "Adenosindiphosphat",
+      "Adenosintriphosphat",
+      "Adenosinmonophosphat",
+      "Aminotriphosphat"
+    ],
+    "correct_answer": "Adenosintriphosphat",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_007",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "neurobiology",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Neurotransmitter löst an der motorischen Endplatte die Muskelkontraktion aus?",
+    "options": [
+      "Dopamin",
+      "Serotonin",
+      "Acetylcholin",
+      "GABA"
+    ],
+    "correct_answer": "Acetylcholin",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_008",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "evolution",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt die Theorie zur Entstehung von Mitochondrien und Chloroplasten?",
+    "options": [
+      "Zelltheorie",
+      "Endosymbiontentheorie",
+      "Evolutionstheorie",
+      "Keimtheorie"
+    ],
+    "correct_answer": "Endosymbiontentheorie",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_009",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Basen paaren sich in der DNA?",
+    "options": [
+      "A–G und T–C",
+      "Adenin–Thymin und Guanin–Cytosin",
+      "A–C und G–T",
+      "nur Purine untereinander"
+    ],
+    "correct_answer": "Adenin–Thymin und Guanin–Cytosin",
+    "is_active": true
+  },
+  {
+    "question_id": "biology_hard_010",
+    "subject": "biology",
+    "language_code": null,
+    "subtopic": "genetics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der Vorgang, bei dem mRNA von der DNA abgeschrieben wird?",
+    "options": [
+      "Translation",
+      "Transkription",
+      "Replikation",
+      "Splicing"
+    ],
+    "correct_answer": "Transkription",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_001",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Einheit der Kraft?",
+    "options": [
+      "Joule",
+      "Newton (N)",
+      "Watt",
+      "Pascal"
+    ],
+    "correct_answer": "Newton (N)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_002",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "optics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie schnell ist Licht ungefähr?",
+    "options": [
+      "300 km/s",
+      "30.000 km/s",
+      "300.000 km/s",
+      "3.000.000 km/s"
+    ],
+    "correct_answer": "300.000 km/s",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_003",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "thermodynamics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Bei welcher Temperatur kocht Wasser bei Normaldruck?",
+    "options": [
+      "0 °C",
+      "50 °C",
+      "100 °C",
+      "212 °C"
+    ],
+    "correct_answer": "100 °C",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_004",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "astronomy",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Planet ist der Sonne am nächsten?",
+    "options": [
+      "Venus",
+      "Merkur",
+      "Mars",
+      "Erde"
+    ],
+    "correct_answer": "Merkur",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_005",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Kraft zieht Gegenstände zur Erde?",
+    "options": [
+      "Magnetismus",
+      "Gravitation (Schwerkraft)",
+      "Reibung",
+      "Zentrifugalkraft"
+    ],
+    "correct_answer": "Gravitation (Schwerkraft)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_006",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "electricity",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Einheit der elektrischen Spannung?",
+    "options": [
+      "Ampere",
+      "Ohm",
+      "Volt (V)",
+      "Watt"
+    ],
+    "correct_answer": "Volt (V)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_007",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "acoustics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Kann sich Schall im Vakuum ausbreiten?",
+    "options": [
+      "Ja",
+      "Nein",
+      "Nur bei hohen Frequenzen",
+      "Nur bei tiefen Frequenzen"
+    ],
+    "correct_answer": "Nein",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_008",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "thermodynamics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welche drei klassischen Aggregatzustände gibt es?",
+    "options": [
+      "Fest, flüssig, Plasma",
+      "Fest, flüssig, gasförmig",
+      "Fest, gasförmig, Plasma",
+      "Flüssig, gasförmig, Bose-Einstein"
+    ],
+    "correct_answer": "Fest, flüssig, gasförmig",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_009",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "electromagnetism",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißen die zwei Pole eines Magneten?",
+    "options": [
+      "Plus und Minus",
+      "Nordpol und Südpol",
+      "Ost und West",
+      "Positiv und Negativ"
+    ],
+    "correct_answer": "Nordpol und Südpol",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_easy_010",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "waves",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Einheit der Frequenz?",
+    "options": [
+      "Watt",
+      "Hertz (Hz)",
+      "Joule",
+      "Tesla"
+    ],
+    "correct_answer": "Hertz (Hz)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_001",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "electricity",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lautet das Ohmsche Gesetz?",
+    "options": [
+      "U = R / I",
+      "U = R · I",
+      "I = R · U",
+      "R = U + I"
+    ],
+    "correct_answer": "U = R · I",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_002",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lautet das zweite Newtonsche Gesetz?",
+    "options": [
+      "F = m / a",
+      "F = m · a",
+      "F = m + a",
+      "F = a / m"
+    ],
+    "correct_answer": "F = m · a",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_003",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie berechnet man die kinetische Energie?",
+    "options": [
+      "E = m · v",
+      "E = m · v²",
+      "E = ½ · m · v²",
+      "E = ½ · m · a"
+    ],
+    "correct_answer": "E = ½ · m · v²",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_004",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Fallbeschleunigung auf der Erde?",
+    "options": [
+      "10 m/s²",
+      "ca. 9,81 m/s²",
+      "8,9 m/s²",
+      "11,2 m/s²"
+    ],
+    "correct_answer": "ca. 9,81 m/s²",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_005",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die Einheit der Leistung?",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt (W)",
+      "Pascal"
+    ],
+    "correct_answer": "Watt (W)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_006",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "thermodynamics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was besagt der Energieerhaltungssatz?",
+    "options": [
+      "Energie entsteht aus dem Nichts",
+      "Energie geht nicht verloren, sie wird nur umgewandelt",
+      "Energie nimmt immer ab",
+      "Energie ist nur in Materie gespeichert"
+    ],
+    "correct_answer": "Energie geht nicht verloren, sie wird nur umgewandelt",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_007",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "optics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was passiert mit Licht beim Übergang von Luft in Wasser?",
+    "options": [
+      "Es wird reflektiert",
+      "Es wird gebrochen",
+      "Es wird absorbiert",
+      "Es ändert die Frequenz"
+    ],
+    "correct_answer": "Es wird gebrochen",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_008",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "thermodynamics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist der absolute Nullpunkt?",
+    "options": [
+      "0 °C",
+      "−100 °C",
+      "0 K = −273,15 °C",
+      "−273 K"
+    ],
+    "correct_answer": "0 K = −273,15 °C",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_009",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "optics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Um welche Art von Welle handelt es sich bei Licht?",
+    "options": [
+      "Schallwelle",
+      "Wasserwelle",
+      "Elektromagnetische Welle",
+      "Materiewelle"
+    ],
+    "correct_answer": "Elektromagnetische Welle",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_med_010",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "mechanics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viel sind 72 km/h in m/s?",
+    "options": [
+      "10 m/s",
+      "20 m/s",
+      "25 m/s",
+      "72 m/s"
+    ],
+    "correct_answer": "20 m/s",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_001",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "relativity",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was besagt E = mc²?",
+    "options": [
+      "Energie ist gleich Masse mal Geschwindigkeit",
+      "Masse und Energie sind äquivalent",
+      "Lichtgeschwindigkeit ist konstant",
+      "Masse nimmt mit der Energie ab"
+    ],
+    "correct_answer": "Masse und Energie sind äquivalent",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_002",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "quantum_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was besagt die Heisenbergsche Unschärferelation?",
+    "options": [
+      "Energie und Zeit sind unbestimmt",
+      "Ort und Impuls eines Teilchens sind nicht gleichzeitig beliebig genau bestimmbar",
+      "Wellen und Teilchen sind dasselbe",
+      "Die Lichtgeschwindigkeit ist die Grenze"
+    ],
+    "correct_answer": "Ort und Impuls eines Teilchens sind nicht gleichzeitig beliebig genau bestimmbar",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_003",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "quantum_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist das Plancksche Wirkungsquantum?",
+    "options": [
+      "h ≈ 6,626 · 10⁻²³",
+      "h ≈ 6,626 · 10⁻³⁴ J·s",
+      "h ≈ 3 · 10⁸",
+      "h ≈ 1,6 · 10⁻¹⁹"
+    ],
+    "correct_answer": "h ≈ 6,626 · 10⁻³⁴ J·s",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_004",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "particle_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Teilchen vermittelt die elektromagnetische Wechselwirkung?",
+    "options": [
+      "Gluon",
+      "Graviton",
+      "Photon",
+      "W-Boson"
+    ],
+    "correct_answer": "Photon",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_005",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "thermodynamics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was besagt der zweite Hauptsatz der Thermodynamik?",
+    "options": [
+      "Energie bleibt erhalten",
+      "Die Entropie eines abgeschlossenen Systems nimmt nicht ab",
+      "Wärme fließt von kalt nach warm",
+      "Der absolute Nullpunkt ist erreichbar"
+    ],
+    "correct_answer": "Die Entropie eines abgeschlossenen Systems nimmt nicht ab",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_006",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "astrophysics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was beschreibt der Schwarzschildradius?",
+    "options": [
+      "Den Radius der Sonne",
+      "Den Radius des Ereignishorizonts eines Schwarzen Lochs",
+      "Den Erdradius",
+      "Den Atomradius"
+    ],
+    "correct_answer": "Den Radius des Ereignishorizonts eines Schwarzen Lochs",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_007",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "astronomy",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie groß ist die Fluchtgeschwindigkeit der Erde?",
+    "options": [
+      "7,9 km/s",
+      "ca. 11,2 km/s",
+      "3 km/s",
+      "30 km/s"
+    ],
+    "correct_answer": "ca. 11,2 km/s",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_008",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "quantum_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Was beschreibt die Schrödingergleichung?",
+    "options": [
+      "Die Bewegung von Planeten",
+      "Die zeitliche Entwicklung der Wellenfunktion eines Quantensystems",
+      "Die Entstehung des Universums",
+      "Die Struktur von Atomen"
+    ],
+    "correct_answer": "Die zeitliche Entwicklung der Wellenfunktion eines Quantensystems",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_009",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "particle_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wann und wo wurde das Higgs-Boson nachgewiesen?",
+    "options": [
+      "2000 am Fermilab",
+      "2012 am CERN (LHC)",
+      "2015 am DESY",
+      "1995 am SLAC"
+    ],
+    "correct_answer": "2012 am CERN (LHC)",
+    "is_active": true
+  },
+  {
+    "question_id": "physics_hard_010",
+    "subject": "physics",
+    "language_code": null,
+    "subtopic": "particle_physics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche vier Grundkräfte gibt es?",
+    "options": [
+      "Nur Gravitation und Elektromagnetismus",
+      "Gravitation, Elektromagnetismus, schwache und starke Wechselwirkung",
+      "Nur starke und schwache Wechselwirkung",
+      "Magnetismus, Elektrizität, Gravitation, Reibung"
+    ],
+    "correct_answer": "Gravitation, Elektromagnetismus, schwache und starke Wechselwirkung",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_001",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Titanic“ Regie?",
+    "options": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "correct_answer": "James Cameron",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_002",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "characters",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der berühmte Zauberschüler mit der Narbe?",
+    "options": [
+      "Frodo",
+      "Harry Potter",
+      "Luke Skywalker",
+      "Percy Jackson"
+    ],
+    "correct_answer": "Harry Potter",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_003",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "animation",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Pixar-Film handelt von einem verlorenen Clownfisch?",
+    "options": [
+      "Die Monster AG",
+      "Findet Nemo",
+      "Ratatouille",
+      "Up"
+    ],
+    "correct_answer": "Findet Nemo",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_004",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "franchises",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Filmreihe kommt Darth Vader vor?",
+    "options": [
+      "Star Trek",
+      "Star Wars",
+      "Guardians of the Galaxy",
+      "Avatar"
+    ],
+    "correct_answer": "Star Wars",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_005",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "actors",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wer spielt Captain Jack Sparrow?",
+    "options": [
+      "Orlando Bloom",
+      "Johnny Depp",
+      "Brad Pitt",
+      "Tom Cruise"
+    ],
+    "correct_answer": "Johnny Depp",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_006",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "characters",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der junge Löwe in „Der König der Löwen“?",
+    "options": [
+      "Mufasa",
+      "Simba",
+      "Scar",
+      "Timon"
+    ],
+    "correct_answer": "Simba",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_007",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "franchises",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Filmreihe geht es um die Vernichtung eines Rings?",
+    "options": [
+      "Harry Potter",
+      "Der Herr der Ringe",
+      "Narnia",
+      "Game of Thrones"
+    ],
+    "correct_answer": "Der Herr der Ringe",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_008",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "characters",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der grüne Oger aus dem Animationsfilm?",
+    "options": [
+      "Fiona",
+      "Shrek",
+      "Donkey",
+      "Puss"
+    ],
+    "correct_answer": "Shrek",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_009",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "animation",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welchem Disney-Film kommt Elsa vor?",
+    "options": [
+      "Die Schöne und das Biest",
+      "Die Eiskönigin (Frozen)",
+      "Moana",
+      "Tangled"
+    ],
+    "correct_answer": "Die Eiskönigin (Frozen)",
+    "is_active": true
+  },
+  {
+    "question_id": "film_easy_010",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "awards",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt der bekannteste Filmpreis der Welt?",
+    "options": [
+      "Golden Globe",
+      "Oscar",
+      "Emmy",
+      "BAFTA"
+    ],
+    "correct_answer": "Oscar",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_001",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Pulp Fiction“ Regie?",
+    "options": [
+      "Martin Scorsese",
+      "Quentin Tarantino",
+      "David Fincher",
+      "Coen-Brüder"
+    ],
+    "correct_answer": "Quentin Tarantino",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_002",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "actors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer spielte „Forrest Gump“?",
+    "options": [
+      "Brad Pitt",
+      "Tom Hanks",
+      "Robin Williams",
+      "Kevin Costner"
+    ],
+    "correct_answer": "Tom Hanks",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_003",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Inception“ Regie?",
+    "options": [
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "correct_answer": "Christopher Nolan",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_004",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "quotes",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "In welchem Film fällt „Ich bin dein Vater“?",
+    "options": [
+      "Star Wars: Eine neue Hoffnung",
+      "Star Wars: Das Imperium schlägt zurück",
+      "Die Rückkehr der Jedi-Ritter",
+      "Die Rache der Sith"
+    ],
+    "correct_answer": "Star Wars: Das Imperium schlägt zurück",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_005",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "awards",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Aus welchem Land stammt der Oscar-Gewinner „Parasite“ (2020)?",
+    "options": [
+      "Japan",
+      "China",
+      "Südkorea",
+      "Thailand"
+    ],
+    "correct_answer": "Südkorea",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_006",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "actors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer spielte den Joker im Film von 2019?",
+    "options": [
+      "Heath Ledger",
+      "Joaquin Phoenix",
+      "Jared Leto",
+      "Jack Nicholson"
+    ],
+    "correct_answer": "Joaquin Phoenix",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_007",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "characters",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie heißt die Hauptfigur in „Matrix“?",
+    "options": [
+      "Morpheus",
+      "Neo",
+      "Trinity",
+      "Agent Smith"
+    ],
+    "correct_answer": "Neo",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_008",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "awards",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Für welchen Film bekam Leonardo DiCaprio seinen ersten Oscar?",
+    "options": [
+      "Titanic",
+      "Inception",
+      "The Revenant",
+      "The Wolf of Wall Street"
+    ],
+    "correct_answer": "The Revenant",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_009",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Der Pate“ Regie?",
+    "options": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Sergio Leone"
+    ],
+    "correct_answer": "Francis Ford Coppola",
+    "is_active": true
+  },
+  {
+    "question_id": "film_med_010",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Jurassic Park“ Regie?",
+    "options": [
+      "James Cameron",
+      "Steven Spielberg",
+      "George Lucas",
+      "Ridley Scott"
+    ],
+    "correct_answer": "Steven Spielberg",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_001",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Citizen Kane“ Regie?",
+    "options": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "John Ford",
+      "Frank Capra"
+    ],
+    "correct_answer": "Orson Welles",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_002",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Psycho“ Regie?",
+    "options": [
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Billy Wilder",
+      "Roman Polanski"
+    ],
+    "correct_answer": "Alfred Hitchcock",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_003",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "film_history",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Film gilt als erster abendfüllender Tonfilm?",
+    "options": [
+      "Metropolis",
+      "Der Jazzsänger (1927)",
+      "Nosferatu",
+      "The Birth of a Nation"
+    ],
+    "correct_answer": "Der Jazzsänger (1927)",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_004",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Metropolis“ (1927) Regie?",
+    "options": [
+      "F.W. Murnau",
+      "Fritz Lang",
+      "Sergej Eisenstein",
+      "Robert Wiene"
+    ],
+    "correct_answer": "Fritz Lang",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_005",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "directors",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Das Boot“ Regie?",
+    "options": [
+      "Rainer Werner Fassbinder",
+      "Wolfgang Petersen",
+      "Volker Schlöndorff",
+      "Werner Herzog"
+    ],
+    "correct_answer": "Wolfgang Petersen",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_006",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "sci_fi",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "In welchem Kubrick-Film kommt der Computer HAL 9000 vor?",
+    "options": [
+      "Clockwork Orange",
+      "2001: Odyssee im Weltraum",
+      "Shining",
+      "Full Metal Jacket"
+    ],
+    "correct_answer": "2001: Odyssee im Weltraum",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_007",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "film_history",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welchen Kurosawa-Film von 1954 gibt es?",
+    "options": [
+      "Rashomon",
+      "Die sieben Samurai",
+      "Yojimbo",
+      "Ran"
+    ],
+    "correct_answer": "Die sieben Samurai",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_008",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "awards",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche drei Filme gewannen je 11 Oscars?",
+    "options": [
+      "Gone with the Wind, Titanic, Avatar",
+      "Ben Hur, Titanic, Der Herr der Ringe: Die Rückkehr des Königs",
+      "West Side Story, Titanic, La La Land",
+      "Titanic, Avatar, Oppenheimer"
+    ],
+    "correct_answer": "Ben Hur, Titanic, Der Herr der Ringe: Die Rückkehr des Königs",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_009",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "film_history",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer führte bei „Das Cabinet des Dr. Caligari“ Regie?",
+    "options": [
+      "Fritz Lang",
+      "Robert Wiene",
+      "F.W. Murnau",
+      "G.W. Pabst"
+    ],
+    "correct_answer": "Robert Wiene",
+    "is_active": true
+  },
+  {
+    "question_id": "film_hard_010",
+    "subject": "film",
+    "language_code": null,
+    "subtopic": "actors",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer spielt die Hauptrolle in „Taxi Driver“?",
+    "options": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Harvey Keitel",
+      "Joe Pesci"
+    ],
+    "correct_answer": "Robert De Niro",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_001",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Spieler hat eine Fußballmannschaft auf dem Feld?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "9"
+    ],
+    "correct_answer": "11",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_002",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welchem Abstand finden die Olympischen Sommerspiele statt?",
+    "options": [
+      "Alle 2 Jahre",
+      "Alle 4 Jahre",
+      "Alle 5 Jahre",
+      "Jährlich"
+    ],
+    "correct_answer": "Alle 4 Jahre",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_003",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "tennis",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Sportart gibt es das Turnier in Wimbledon?",
+    "options": [
+      "Golf",
+      "Tennis",
+      "Badminton",
+      "Cricket"
+    ],
+    "correct_answer": "Tennis",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_004",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Ringe hat das Olympia-Symbol?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct_answer": "5",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_005",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "athletics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lang ist ein Marathon?",
+    "options": [
+      "40 km",
+      "42,195 km",
+      "45 km",
+      "21,1 km"
+    ],
+    "correct_answer": "42,195 km",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_006",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "basketball",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Sportart gibt es den „Slam Dunk“?",
+    "options": [
+      "Volleyball",
+      "Basketball",
+      "Handball",
+      "Tennis"
+    ],
+    "correct_answer": "Basketball",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_007",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "In welchem Land wurde Deutschland 2014 Fußball-Weltmeister?",
+    "options": [
+      "Südafrika",
+      "Brasilien",
+      "Russland",
+      "Deutschland"
+    ],
+    "correct_answer": "Brasilien",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_008",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "volleyball",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Spieler pro Team stehen beim Volleyball auf dem Feld?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correct_answer": "6",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_009",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Was folgt auf eine zweite Gelbe Karte?",
+    "options": [
+      "Freistoß",
+      "Gelb-Rot (Platzverweis)",
+      "Elfmeter",
+      "Verwarnung"
+    ],
+    "correct_answer": "Gelb-Rot (Platzverweis)",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_easy_010",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 1,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Medaille gibt es für Platz 1?",
+    "options": [
+      "Silber",
+      "Bronze",
+      "Gold",
+      "Platin"
+    ],
+    "correct_answer": "Gold",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_001",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welches Land wurde 2010 Fußball-Weltmeister?",
+    "options": [
+      "Niederlande",
+      "Spanien",
+      "Deutschland",
+      "Brasilien"
+    ],
+    "correct_answer": "Spanien",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_002",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "tennis",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Grand-Slam-Turniere gibt es im Tennis pro Jahr?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct_answer": "4",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_003",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wo fanden die Olympischen Sommerspiele 2016 statt?",
+    "options": [
+      "London",
+      "Tokio",
+      "Rio de Janeiro",
+      "Peking"
+    ],
+    "correct_answer": "Rio de Janeiro",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_004",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "basketball",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Spieler pro Team stehen beim Basketball gleichzeitig auf dem Feld?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correct_answer": "5",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_005",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "motorsport",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie viele Formel-1-Weltmeistertitel haben Schumacher und Hamilton jeweils gewonnen?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "7",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_006",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "athletics",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Wie schnell lief Usain Bolt den 100-m-Weltrekord?",
+    "options": [
+      "9,69 s",
+      "9,58 s",
+      "9,72 s",
+      "9,63 s"
+    ],
+    "correct_answer": "9,58 s",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_007",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "darts",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Was ist die höchstmögliche Punktzahl mit drei Darts?",
+    "options": [
+      "160",
+      "170",
+      "180",
+      "200"
+    ],
+    "correct_answer": "180",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_008",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "golf",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Sportart gibt es ein „Birdie“?",
+    "options": [
+      "Tennis",
+      "Golf",
+      "Badminton",
+      "Baseball"
+    ],
+    "correct_answer": "Golf",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_009",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "Welcher Verein ist deutscher Fußball-Rekordmeister?",
+    "options": [
+      "Borussia Dortmund",
+      "FC Bayern München",
+      "Schalke 04",
+      "Werder Bremen"
+    ],
+    "correct_answer": "FC Bayern München",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_med_010",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "ice_hockey",
+    "grade_level": null,
+    "difficulty_tier": 2,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Sportart wird der Stanley Cup vergeben?",
+    "options": [
+      "Basketball",
+      "Eishockey",
+      "American Football",
+      "Baseball"
+    ],
+    "correct_answer": "Eishockey",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_001",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer erzielte 1986 das Tor mit der „Hand Gottes“?",
+    "options": [
+      "Pelé",
+      "Diego Maradona",
+      "Zico",
+      "Platini"
+    ],
+    "correct_answer": "Diego Maradona",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_002",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wo fanden die ersten Olympischen Spiele der Neuzeit 1896 statt?",
+    "options": [
+      "Paris",
+      "Athen",
+      "London",
+      "Rom"
+    ],
+    "correct_answer": "Athen",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_003",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "athletics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer lief 1954 als Erster die Meile unter 4 Minuten?",
+    "options": [
+      "Sebastian Coe",
+      "Roger Bannister",
+      "Steve Prefontaine",
+      "Emil Zátopek"
+    ],
+    "correct_answer": "Roger Bannister",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_004",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer hat die meisten Ballon-d'Or-Auszeichnungen gewonnen?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi (8)",
+      "Michel Platini",
+      "Johan Cruyff"
+    ],
+    "correct_answer": "Lionel Messi (8)",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_005",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "football",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie ging das „Wunder von Bern“ 1954 aus?",
+    "options": [
+      "Ungarn gewann 3:2",
+      "Deutschland gewann 3:2 gegen Ungarn",
+      "Unentschieden",
+      "Deutschland gewann 2:1"
+    ],
+    "correct_answer": "Deutschland gewann 3:2 gegen Ungarn",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_006",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "tennis",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Welche Tennisspielerin gewann 1988 den „Golden Slam“?",
+    "options": [
+      "Martina Navratilova",
+      "Steffi Graf",
+      "Serena Williams",
+      "Chris Evert"
+    ],
+    "correct_answer": "Steffi Graf",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_007",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "olympics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wer hat die meisten olympischen Goldmedaillen gewonnen?",
+    "options": [
+      "Usain Bolt",
+      "Michael Phelps (23)",
+      "Larissa Latynina",
+      "Carl Lewis"
+    ],
+    "correct_answer": "Michael Phelps (23)",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_008",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "swimming",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie lang ist eine olympische Schwimmbahn?",
+    "options": [
+      "25 m",
+      "50 m",
+      "100 m",
+      "33 m"
+    ],
+    "correct_answer": "50 m",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_009",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "athletics",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "In welcher Sportart wurde der „Fosbury-Flop“ erfunden?",
+    "options": [
+      "Weitsprung",
+      "Hochsprung",
+      "Stabhochsprung",
+      "Dreisprung"
+    ],
+    "correct_answer": "Hochsprung",
+    "is_active": true
+  },
+  {
+    "question_id": "sport_hard_010",
+    "subject": "sport",
+    "language_code": null,
+    "subtopic": "tennis",
+    "grade_level": null,
+    "difficulty_tier": 3,
+    "question_type": "multiple_choice",
+    "prompt": "Wie oft gewann Rafael Nadal die French Open?",
+    "options": [
+      "10-mal",
+      "12-mal",
+      "14-mal",
+      "16-mal"
+    ],
+    "correct_answer": "14-mal",
+    "is_active": true
+  }
+]

@@ -1,0 +1,128 @@
+# Warmes Papier-Theme mit türkisem Akzent.
+# Grundlage: Streamlit-Vorlage warm-editorial, Primärfarbe auf Türkis gesetzt.
+# Weiße Schrift auf #0F766E hat ein Kontrastverhältnis von etwa 5,5:1.
+
+[theme]
+font = "'Instrument Sans':https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap"
+headingFont = "'Fraunces':https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap"
+baseFontSize = 16
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["34px", "22px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 600
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+showSidebarBorder = false
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+
+[theme.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#FBF9F4"
+secondaryBackgroundColor = "#F2EDE3"
+codeBackgroundColor = "#F2EDE3"
+textColor = "#1F1A14"
+linkColor = "#0F766E"
+borderColor = "#E5DDCF"
+codeTextColor = "#4A4036"
+blueColor = "#0369A1"
+greenColor = "#3F7D20"
+yellowColor = "#B7791F"
+orangeColor = "#C2410C"
+redColor = "#B91C1C"
+violetColor = "#7C3AED"
+grayColor = "#7A7268"
+chartCategoricalColors = [
+    "#0F766E",
+    "#C2410C",
+    "#5B5BD6",
+    "#B7791F",
+    "#BE185D",
+    "#0369A1",
+    "#4D8A0C",
+    "#7C3AED",
+]
+chartSequentialColors = [
+    "#E7F6F3",
+    "#CDEBE6",
+    "#A9DCD4",
+    "#7EC9BE",
+    "#54B3A6",
+    "#2E9A8C",
+    "#0F766E",
+    "#0C5E58",
+    "#094740",
+    "#06302B",
+]
+dataframeBorderColor = "#E5DDCF"
+dataframeHeaderBackgroundColor = "#F5F0E7"
+dataframeHeaderTextColor = "#5E554A"
+
+[theme.dark]
+primaryColor = "#0F766E"
+backgroundColor = "#15130F"
+secondaryBackgroundColor = "#211D18"
+codeBackgroundColor = "#211D18"
+textColor = "#EEE8DE"
+linkColor = "#5EEAD4"
+borderColor = "#342E26"
+codeTextColor = "#D6CDBF"
+blueColor = "#3A9BDA"
+greenColor = "#7DB45A"
+yellowColor = "#D9A53A"
+orangeColor = "#E0703A"
+redColor = "#EF6A5A"
+violetColor = "#A58BF0"
+grayColor = "#948B80"
+chartCategoricalColors = [
+    "#2DD4BF",
+    "#E0703A",
+    "#7B76EE",
+    "#C08A1C",
+    "#E0558F",
+    "#3A9BDA",
+    "#6A9E2E",
+    "#9273E6",
+]
+chartSequentialColors = [
+    "#062421",
+    "#0C3330",
+    "#12443F",
+    "#18564E",
+    "#1E695E",
+    "#247C6E",
+    "#2A907E",
+    "#4EAA9A",
+    "#7CC4B8",
+    "#B4E0D8",
+]
+dataframeBorderColor = "#342E26"
+dataframeHeaderBackgroundColor = "#1B1814"
+dataframeHeaderTextColor = "#B3A99B"
+
+[theme.light.sidebar]
+backgroundColor = "#F4EFE6"
+secondaryBackgroundColor = "#EAE3D6"
+codeBackgroundColor = "#EAE3D6"
+textColor = "#1F1A14"
+borderColor = "#E0D7C7"
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+
+[theme.dark.sidebar]
+backgroundColor = "#1A1713"
+secondaryBackgroundColor = "#26211B"
+codeBackgroundColor = "#26211B"
+textColor = "#EEE8DE"
+borderColor = "#342E26"
+primaryColor = "#0F766E"
+linkColor = "#5EEAD4"
